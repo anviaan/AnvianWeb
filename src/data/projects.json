@@ -11,14 +11,14 @@
     "sources": {
       "modrinth": {
         "url": "https://modrinth.com/mod/-bedrock-plus",
-        "downloads": 62773,
-        "updatedAt": "2026-12-04T09:00:00.000Z",
+        "downloads": 62799,
+        "updatedAt": "2026-12-05T09:00:00.000Z",
         "stale": false
       },
       "curseforge": {
         "url": "https://www.curseforge.com/minecraft/mc-mods/bedrock-pus",
-        "downloads": 172257,
-        "updatedAt": "2026-12-04T09:00:00.000Z",
+        "downloads": 172305,
+        "updatedAt": "2026-12-05T09:00:00.000Z",
         "stale": false
       }
     },
@@ -31,7 +31,7 @@
       "curseforge"
     ],
     "reportedDownloads": {
-      "value": 235030,
+      "value": 235104,
       "stale": false,
       "partial": false
     },
@@ -49,14 +49,14 @@
     "sources": {
       "modrinth": {
         "url": "https://modrinth.com/mod/-sculk-horn",
-        "downloads": 254319,
-        "updatedAt": "2026-12-04T09:00:00.000Z",
+        "downloads": 254419,
+        "updatedAt": "2026-12-05T09:00:00.000Z",
         "stale": false
       },
       "curseforge": {
         "url": "https://www.curseforge.com/minecraft/mc-mods/sculk-horn",
-        "downloads": 365135,
-        "updatedAt": "2026-12-04T09:00:00.000Z",
+        "downloads": 365175,
+        "updatedAt": "2026-12-05T09:00:00.000Z",
         "stale": false
       }
     },
@@ -69,7 +69,7 @@
       "curseforge"
     ],
     "reportedDownloads": {
-      "value": 619454,
+      "value": 619594,
       "stale": false,
       "partial": false
     },
@@ -87,14 +87,14 @@
     "sources": {
       "modrinth": {
         "url": "https://modrinth.com/mod/anvians-lib",
-        "downloads": 1150280,
-        "updatedAt": "2026-12-04T09:00:00.000Z",
+        "downloads": 1152276,
+        "updatedAt": "2026-12-05T09:00:00.000Z",
         "stale": false
       },
       "curseforge": {
         "url": "https://www.curseforge.com/minecraft/mc-mods/anvians-lib",
-        "downloads": 1375798,
-        "updatedAt": "2026-12-04T09:00:00.000Z",
+        "downloads": 1377404,
+        "updatedAt": "2026-12-05T09:00:00.000Z",
         "stale": false
       }
     },
@@ -107,7 +107,7 @@
       "curseforge"
     ],
     "reportedDownloads": {
-      "value": 2526078,
+      "value": 2529680,
       "stale": false,
       "partial": false
     },
@@ -125,14 +125,14 @@
     "sources": {
       "modrinth": {
         "url": "https://modrinth.com/mod/chiseled-bookshelf-visualizer",
-        "downloads": 1474816,
-        "updatedAt": "2026-12-04T09:00:00.000Z",
+        "downloads": 1475742,
+        "updatedAt": "2026-12-05T09:00:00.000Z",
         "stale": false
       },
       "curseforge": {
         "url": "https://www.curseforge.com/minecraft/mc-mods/chiseled-bookshelf-visualizer",
-        "downloads": 666729,
-        "updatedAt": "2026-12-04T09:00:00.000Z",
+        "downloads": 667119,
+        "updatedAt": "2026-12-05T09:00:00.000Z",
         "stale": false
       }
     },
@@ -145,7 +145,7 @@
       "curseforge"
     ],
     "reportedDownloads": {
-      "value": 2141545,
+      "value": 2142861,
       "stale": false,
       "partial": false
     },
@@ -163,14 +163,14 @@
     "sources": {
       "modrinth": {
         "url": "https://modrinth.com/mod/create_unbreakable",
-        "downloads": 158848,
-        "updatedAt": "2026-12-04T09:00:00.000Z",
+        "downloads": 158917,
+        "updatedAt": "2026-12-05T09:00:00.000Z",
         "stale": false
       },
       "curseforge": {
         "url": "https://www.curseforge.com/minecraft/mc-mods/create-unbreakable-tools",
-        "downloads": 388635,
-        "updatedAt": "2026-12-04T09:00:00.000Z",
+        "downloads": 388775,
+        "updatedAt": "2026-12-05T09:00:00.000Z",
         "stale": false
       }
     },
@@ -183,7 +183,7 @@
       "curseforge"
     ],
     "reportedDownloads": {
-      "value": 547483,
+      "value": 547692,
       "stale": false,
       "partial": false
     },
@@ -201,14 +201,14 @@
     "sources": {
       "modrinth": {
         "url": "https://modrinth.com/modpack/createandspace",
-        "downloads": 74481,
-        "updatedAt": "2026-12-04T09:00:00.000Z",
+        "downloads": 74516,
+        "updatedAt": "2026-12-05T09:00:00.000Z",
         "stale": false
       },
       "curseforge": {
         "url": "https://www.curseforge.com/minecraft/modpacks/createandspace",
-        "downloads": 4359,
-        "updatedAt": "2026-12-04T09:00:00.000Z",
+        "downloads": 4361,
+        "updatedAt": "2026-12-05T09:00:00.000Z",
         "stale": false
       }
     },
@@ -221,7 +221,7 @@
       "curseforge"
     ],
     "reportedDownloads": {
-      "value": 78840,
+      "value": 78877,
       "stale": false,
       "partial": false
     },
@@ -239,14 +239,14 @@
     "sources": {
       "modrinth": {
         "url": "https://modrinth.com/mod/electric-mace",
-        "downloads": 41969,
-        "updatedAt": "2026-12-04T09:00:00.000Z",
+        "downloads": 42056,
+        "updatedAt": "2026-12-05T09:00:00.000Z",
         "stale": false
       },
       "curseforge": {
         "url": "https://www.curseforge.com/minecraft/mc-mods/electric-mace",
-        "downloads": 42624,
-        "updatedAt": "2026-12-04T09:00:00.000Z",
+        "downloads": 42655,
+        "updatedAt": "2026-12-05T09:00:00.000Z",
         "stale": false
       }
     },
@@ -259,7 +259,7 @@
       "curseforge"
     ],
     "reportedDownloads": {
-      "value": 84593,
+      "value": 84711,
       "stale": false,
       "partial": false
     },
@@ -277,14 +277,14 @@
     "sources": {
       "modrinth": {
         "url": "https://modrinth.com/mod/exploitation-timer",
-        "downloads": 12919,
-        "updatedAt": "2026-12-04T09:00:00.000Z",
+        "downloads": 12931,
+        "updatedAt": "2026-12-05T09:00:00.000Z",
         "stale": false
       },
       "curseforge": {
         "url": "https://www.curseforge.com/minecraft/mc-mods/exploitation-timer",
-        "downloads": 15805,
-        "updatedAt": "2026-12-04T09:00:00.000Z",
+        "downloads": 15816,
+        "updatedAt": "2026-12-05T09:00:00.000Z",
         "stale": false
       }
     },
@@ -297,7 +297,7 @@
       "curseforge"
     ],
     "reportedDownloads": {
-      "value": 28724,
+      "value": 28747,
       "stale": false,
       "partial": false
     },
@@ -315,14 +315,14 @@
     "sources": {
       "modrinth": {
         "url": "https://modrinth.com/mod/glow-ink-plus",
-        "downloads": 69319,
-        "updatedAt": "2026-12-04T09:00:00.000Z",
+        "downloads": 69349,
+        "updatedAt": "2026-12-05T09:00:00.000Z",
         "stale": false
       },
       "curseforge": {
         "url": "https://www.curseforge.com/minecraft/mc-mods/glow-ink-plus",
-        "downloads": 122346,
-        "updatedAt": "2026-12-04T09:00:00.000Z",
+        "downloads": 122372,
+        "updatedAt": "2026-12-05T09:00:00.000Z",
         "stale": false
       }
     },
@@ -335,7 +335,7 @@
       "curseforge"
     ],
     "reportedDownloads": {
-      "value": 191665,
+      "value": 191721,
       "stale": false,
       "partial": false
     },
@@ -353,14 +353,14 @@
     "sources": {
       "modrinth": {
         "url": "https://modrinth.com/mod/go-fish-rehooked",
-        "downloads": 1940,
-        "updatedAt": "2026-12-04T09:00:00.000Z",
+        "downloads": 1955,
+        "updatedAt": "2026-12-05T09:00:00.000Z",
         "stale": false
       },
       "curseforge": {
         "url": "https://www.curseforge.com/minecraft/mc-mods/go-fish-rehooked",
-        "downloads": 2311,
-        "updatedAt": "2026-12-04T09:00:00.000Z",
+        "downloads": 2346,
+        "updatedAt": "2026-12-05T09:00:00.000Z",
         "stale": false
       }
     },
@@ -373,7 +373,7 @@
       "curseforge"
     ],
     "reportedDownloads": {
-      "value": 4251,
+      "value": 4301,
       "stale": false,
       "partial": false
     },
@@ -391,14 +391,14 @@
     "sources": {
       "modrinth": {
         "url": "https://modrinth.com/mod/inventorytweak",
-        "downloads": 155151,
-        "updatedAt": "2026-12-04T09:00:00.000Z",
+        "downloads": 155300,
+        "updatedAt": "2026-12-05T09:00:00.000Z",
         "stale": false
       },
       "curseforge": {
         "url": "https://www.curseforge.com/minecraft/mc-mods/inventorytweak",
-        "downloads": 55899,
-        "updatedAt": "2026-12-04T09:00:00.000Z",
+        "downloads": 55970,
+        "updatedAt": "2026-12-05T09:00:00.000Z",
         "stale": false
       }
     },
@@ -411,7 +411,7 @@
       "curseforge"
     ],
     "reportedDownloads": {
-      "value": 211050,
+      "value": 211270,
       "stale": false,
       "partial": false
     },
@@ -429,14 +429,14 @@
     "sources": {
       "modrinth": {
         "url": "https://modrinth.com/mod/morebeeinfo",
-        "downloads": 208907,
-        "updatedAt": "2026-12-04T09:00:00.000Z",
+        "downloads": 209138,
+        "updatedAt": "2026-12-05T09:00:00.000Z",
         "stale": false
       },
       "curseforge": {
         "url": "https://www.curseforge.com/minecraft/mc-mods/morebeeinfo",
-        "downloads": 190403,
-        "updatedAt": "2026-12-04T09:00:00.000Z",
+        "downloads": 190459,
+        "updatedAt": "2026-12-05T09:00:00.000Z",
         "stale": false
       }
     },
@@ -449,7 +449,7 @@
       "curseforge"
     ],
     "reportedDownloads": {
-      "value": 399310,
+      "value": 399597,
       "stale": false,
       "partial": false
     },
@@ -468,7 +468,7 @@
       "modrinth": {
         "url": "https://modrinth.com/mod/perfume-mod",
         "downloads": 271,
-        "updatedAt": "2026-12-04T09:00:00.000Z",
+        "updatedAt": "2026-12-05T09:00:00.000Z",
         "stale": false
       }
     },
@@ -497,14 +497,14 @@
     "sources": {
       "modrinth": {
         "url": "https://modrinth.com/mod/record-days-survived",
-        "downloads": 19999,
-        "updatedAt": "2026-12-04T09:00:00.000Z",
+        "downloads": 20009,
+        "updatedAt": "2026-12-05T09:00:00.000Z",
         "stale": false
       },
       "curseforge": {
         "url": "https://www.curseforge.com/minecraft/mc-mods/record-days-survived",
-        "downloads": 154326,
-        "updatedAt": "2026-12-04T09:00:00.000Z",
+        "downloads": 154338,
+        "updatedAt": "2026-12-05T09:00:00.000Z",
         "stale": false
       }
     },
@@ -517,7 +517,7 @@
       "curseforge"
     ],
     "reportedDownloads": {
-      "value": 174325,
+      "value": 174347,
       "stale": false,
       "partial": false
     },
@@ -535,14 +535,14 @@
     "sources": {
       "modrinth": {
         "url": "https://modrinth.com/resourcepack/sculkhorn3d",
-        "downloads": 1382,
-        "updatedAt": "2026-12-04T09:00:00.000Z",
+        "downloads": 1383,
+        "updatedAt": "2026-12-05T09:00:00.000Z",
         "stale": false
       },
       "curseforge": {
         "url": "https://www.curseforge.com/minecraft/texture-packs/sculkhorn3d",
-        "downloads": 2168,
-        "updatedAt": "2026-12-04T09:00:00.000Z",
+        "downloads": 2169,
+        "updatedAt": "2026-12-05T09:00:00.000Z",
         "stale": false
       }
     },
@@ -555,7 +555,7 @@
       "curseforge"
     ],
     "reportedDownloads": {
-      "value": 3550,
+      "value": 3552,
       "stale": false,
       "partial": false
     },
@@ -573,14 +573,14 @@
     "sources": {
       "modrinth": {
         "url": "https://modrinth.com/mod/simple-mango",
-        "downloads": 18616,
-        "updatedAt": "2026-12-04T09:00:00.000Z",
+        "downloads": 18622,
+        "updatedAt": "2026-12-05T09:00:00.000Z",
         "stale": false
       },
       "curseforge": {
         "url": "https://www.curseforge.com/minecraft/mc-mods/simple-mango",
-        "downloads": 60780,
-        "updatedAt": "2026-12-04T09:00:00.000Z",
+        "downloads": 60810,
+        "updatedAt": "2026-12-05T09:00:00.000Z",
         "stale": false
       }
     },
@@ -593,7 +593,7 @@
       "curseforge"
     ],
     "reportedDownloads": {
-      "value": 79396,
+      "value": 79432,
       "stale": false,
       "partial": false
     },
@@ -611,14 +611,14 @@
     "sources": {
       "modrinth": {
         "url": "https://modrinth.com/mod/sodium-extra-information",
-        "downloads": 781495,
-        "updatedAt": "2026-12-04T09:00:00.000Z",
+        "downloads": 782677,
+        "updatedAt": "2026-12-05T09:00:00.000Z",
         "stale": false
       },
       "curseforge": {
         "url": "https://www.curseforge.com/minecraft/mc-mods/sodium-extra-information",
-        "downloads": 661341,
-        "updatedAt": "2026-12-04T09:00:00.000Z",
+        "downloads": 662210,
+        "updatedAt": "2026-12-05T09:00:00.000Z",
         "stale": false
       }
     },
@@ -631,7 +631,7 @@
       "curseforge"
     ],
     "reportedDownloads": {
-      "value": 1442836,
+      "value": 1444887,
       "stale": false,
       "partial": false
     },
@@ -650,13 +650,13 @@
       "modrinth": {
         "url": "https://modrinth.com/modpack/sutvive-to-zombies-2",
         "downloads": 1076,
-        "updatedAt": "2026-12-04T09:00:00.000Z",
+        "updatedAt": "2026-12-05T09:00:00.000Z",
         "stale": false
       },
       "curseforge": {
         "url": "https://www.curseforge.com/minecraft/modpacks/survive-to-zombies-2",
-        "downloads": 189,
-        "updatedAt": "2026-12-04T09:00:00.000Z",
+        "downloads": 190,
+        "updatedAt": "2026-12-05T09:00:00.000Z",
         "stale": false
       }
     },
@@ -669,7 +669,7 @@
       "curseforge"
     ],
     "reportedDownloads": {
-      "value": 1265,
+      "value": 1266,
       "stale": false,
       "partial": false
     },
@@ -688,13 +688,13 @@
       "modrinth": {
         "url": "https://modrinth.com/mod/usedtotemmessage",
         "downloads": 448,
-        "updatedAt": "2026-12-04T09:00:00.000Z",
+        "updatedAt": "2026-12-05T09:00:00.000Z",
         "stale": false
       },
       "curseforge": {
         "url": "https://www.curseforge.com/minecraft/mc-mods/usedtotemmessage",
-        "downloads": 510,
-        "updatedAt": "2026-12-04T09:00:00.000Z",
+        "downloads": 515,
+        "updatedAt": "2026-12-05T09:00:00.000Z",
         "stale": false
       }
     },
@@ -707,7 +707,7 @@
       "curseforge"
     ],
     "reportedDownloads": {
-      "value": 958,
+      "value": 963,
       "stale": false,
       "partial": false
     },
@@ -726,7 +726,7 @@
       "modrinth": {
         "url": "https://modrinth.com/mod/worldremover",
         "downloads": 463,
-        "updatedAt": "2026-12-04T09:00:00.000Z",
+        "updatedAt": "2026-12-05T09:00:00.000Z",
         "stale": false
       }
     },
@@ -737,7 +737,7 @@
       "modrinth"
     ],
     "reportedDownloads": {
-      "value": 749,
+      "value": 751,
       "stale": false,
       "partial": false
     },
